@@ -104,7 +104,7 @@ notas$`NOTAS PRÉ EXAME` <- pre_exame
 notas$`SITUAÇÃO PRÉ EXAME` <- 
   ifelse(notas$`NOTAS PRÉ EXAME` >= 7,
        "APROVADO",
-       ifelse(notas$`NOTAS PRÉ EXAME` < 4, 
+       ifelse(notas$`NOTAS PRÉ EXAME` < 4,
               "REPROVADO",
               "EXAME"))
 
@@ -144,7 +144,7 @@ notas$`SITUAÇÃO FINAL` <-
 #               editable = F
 #               )
 
-knitr::kable(notas[,c(2,3,4,5,6)])
+knitr::kable(notas[,c(2,3,4,5,6,10,11)])
 #knitr::kable(notas[,c(2,3,4,5,6,7,80,81,82,83)])
 #knitr::kable(notas[,c(2,7,80,81,8,82,83)])
 
