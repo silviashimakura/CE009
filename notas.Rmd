@@ -112,7 +112,7 @@ notas$`NOTAS FINAIS` <-
   ifelse(notas$`SITUAÇÃO PRÉ EXAME` == 'EXAME',
          ifelse(is.na(notas$EXAME),
                 round(notas$`NOTAS PRÉ EXAME`/2,1),
-                round((notas$`NOTAS PRÉ EXAME`+ notas$EXAME)/2, 1)),
+                round((notas$`NOTAS PRÉ EXAME`+ round(as.numeric(notas$EXAME)/10,1))/2,1)),
          notas$`NOTAS PRÉ EXAME`)
 
 notas$`SITUAÇÃO FINAL` <- 
@@ -144,7 +144,7 @@ notas$`SITUAÇÃO FINAL` <-
 #               editable = F
 #               )
 
-knitr::kable(notas[,c(2,3,4,5,6,10,11)])
+knitr::kable(notas[,c(2,3,4,5,6,10,11,8,12,13)])
 #knitr::kable(notas[,c(2,3,4,5,6,7,80,81,82,83)])
 #knitr::kable(notas[,c(2,7,80,81,8,82,83)])
 
